@@ -1,0 +1,9 @@
+{
+  "welcome": "Bienvenido",
+  "form_title": "Registro",
+  "label_email": "Correo Electrónico",
+  "label_phone": "Teléfono (Perú)",
+  "error_email": "Formato de correo inválido",
+  "error_phone": "Debe ser un número de Perú (9XXXXXXXX)",
+  "submit": "Enviar"
+}

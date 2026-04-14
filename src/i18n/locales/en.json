@@ -1,0 +1,9 @@
+{
+  "welcome": "Welcome",
+  "form_title": "Registration",
+  "label_email": "Email Address",
+  "label_phone": "Phone Number (Perú)",
+  "error_email": "Invalid email format",
+  "error_phone": "Must be a Peru phone number(9XXXXXXXX)",
+  "submit": "Send"
+}
